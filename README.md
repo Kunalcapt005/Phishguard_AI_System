@@ -1,2 +1,17 @@
-# Phishguard_AI_System
-PhishGuard AI: a browser extension and web dashboard that detects phishing URLs, scores their risk and explains the warning signs in simple language.
+# PhishGuard AI
+
+A browser extension and website that detects phishing URLs and explains why they look risky.
+
+## Tech Stack
+
+- Extension: Chrome (Manifest V3)
+- Frontend: Next.js (React), Tailwind CSS
+- Backend: Express (API), FastAPI (ML service)
+- Database: MongoDB Atlas
+- Auth: JWT with bcrypt
+- AI: Google Gemini API
+- Deployment: Vercel (frontend), Render (backend)
+
+## Setup
+
+Setup — coming soon.
